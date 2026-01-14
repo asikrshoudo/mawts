@@ -7,3 +7,4 @@ if name in mawts:
 else:
    print("sorry" , name , "is not a student of mawts!")
 
+print("-_+")
